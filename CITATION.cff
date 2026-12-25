@@ -11,6 +11,7 @@ abstract: >-
 authors:
   - family-names: Mahmoud
     given-names: Zakaria
+doi: 10.5281/zenodo.25633296
 version: 0.1.0
 date-released: "2026-12-25"
 license: Apache-2.0

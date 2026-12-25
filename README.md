@@ -1,5 +1,7 @@
 # Wake Word Training
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25633296.svg)](https://doi.org/10.5281/zenodo.25633296)
+
 Train a wake word ("Hey Siri", but yours) on **the real voices of the people who will use it**, with **the microphone
 they will use**, on an ordinary computer. No GPU, no cloud: the recordings never leave your machine.
 
@@ -159,7 +161,8 @@ To David Scripka for openWakeWord and its published features, and to the authors
 
 ## Cite
 
-See [CITATION.cff](CITATION.cff), or the "Cite this repository" button on GitHub.
+DOI: [10.5281/zenodo.25633296](https://doi.org/10.5281/zenodo.25633296) (always the latest version). See also [CITATION.cff](CITATION.cff), or the
+"Cite this repository" button on GitHub.
 
 ## Development
 
