@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: "Wake Word Training: personal wake words from real recordings on an ordinary computer"
+abstract: >-
+  A small tool to train a wake word on the real voices of the people who will use it, recorded with the microphone of
+  the final device. It guides the recording, trains a compact classifier on top of pretrained speech embeddings without
+  a GPU, and measures missed words and false wake-ups by cross-validation on held-out recordings. Ordinary talk of the
+  same speakers, cut into short isolated words, is used as negative examples so that the model learns the word and not
+  the voice. Detection runs in real time on a Raspberry Pi 3.
+authors:
+  - family-names: Mahmoud
+    given-names: Zakaria
+version: 0.1.0
+date-released: "2026-12-25"
+license: Apache-2.0
+repository-code: "https://github.com/ZakariaMahmoud/wakeword-training"
+keywords:
+  - wake word
+  - keyword spotting
+  - speech
+  - voice assistant
+  - few-shot learning
+  - raspberry pi

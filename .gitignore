@@ -1,0 +1,15 @@
+# voices are personal: never commit recordings, or models trained on them
+recordings/
+*.wav
+*.npz
+*.npy
+*.f2
+report.txt
+report.json
+
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/

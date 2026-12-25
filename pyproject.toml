@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wakeword-training"
+description = "Train a wake word on the voices of the people who will use it, on an ordinary computer"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Zakaria Mahmoud" }]
+keywords = ["wake word", "keyword spotting", "speech", "voice assistant", "raspberry pi"]
+dependencies = ["numpy>=1.26", "onnxruntime>=1.17"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+train = ["scipy>=1.11", "sounddevice>=0.4.6"]
+
+[project.scripts]
+wakeword-training = "wakeword_training.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ZakariaMahmoud/wakeword-training"
+
+[tool.setuptools]
+packages = ["wakeword_training"]
+
+[tool.setuptools.dynamic]
+version = { attr = "wakeword_training.__version__" }
